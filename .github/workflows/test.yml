@@ -20,4 +20,4 @@ jobs:
 
       - name: Run tests with coverage
         run: |
-          pytest --cov=security_utils test_security.py
+          pytest --cov=test_pass unit_test_pass.py
